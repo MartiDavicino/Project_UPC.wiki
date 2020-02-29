@@ -11,8 +11,9 @@
 | Emerald Temple and New York (lvls 3.7 to 3.9 and 14.40 to 14.42) | [03-Emerald Temple](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/03-Emerald%20Temple/Arcade%20-%2003%20-%20Emerald%20Temple.ogg)|
 |![Emerald Temple](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/03-Emerald%20Temple/emerald%20temple%20day.PNG)|
 |![New York](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/03-Emerald%20Temple/New%20york.PNG)|
-|||
-||
+|Ankor Watt and Athens (lvls 4.10 to 4.12 and 11.31 to 11.33)| [04-Ankor Watt](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/04-Angkor%20Wat/Arcade%20-%2004%20-%20Angkor%20Wat.ogg)|
+|![Ankor Watt](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/04-Angkor%20Wat/ankor%20watt.PNG)|
+|![Athens](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/04-Angkor%20Wat/Athens.PNG)|
 |||
 ||
 |||
