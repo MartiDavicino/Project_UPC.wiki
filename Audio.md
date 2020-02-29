@@ -17,8 +17,9 @@
 |Australia and Kenya (lvls 5.13 to 5.15 and 13.37 to 13.39)|[05-Australia](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/05-Australia/Arcade%20-%2005%20-%20Australia.ogg)|
 |![Australia](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/05-Australia/Australia.PNG)|
 |![Kenya](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/05-Australia/Kenya.PNG)|
-|||
-||
+|Taj Mahal and Egypt (lvls 6.16 to 6.18 and 12.34 to 12.36)|[06-Taj Mahal](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/06-Taj%20Mahal/Arcade%20-%2006%20-%20Taj%20Mahal.ogg)|
+|![Taj Mahal](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/06-Taj%20Mahal/Taj%20Mahal.PNG)|
+|![Egypt](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/06-Taj%20Mahal/Egypt.PNG)|
 |||
 ||
 |||
