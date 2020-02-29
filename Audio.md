@@ -20,15 +20,18 @@
 |Taj Mahal and Egypt (lvls 6.16 to 6.18 and 12.34 to 12.36)|[06-Taj Mahal](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/06-Taj%20Mahal/Arcade%20-%2006%20-%20Taj%20Mahal.ogg)|
 |![Taj Mahal](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/06-Taj%20Mahal/Taj%20Mahal.PNG)|
 |![Egypt](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/06-Taj%20Mahal/Egypt.PNG)|
-|||
+|Leningrad and Antartica (lvls 7.19 to 7.21 and 16.46 to 16.48)|[07-Leningrad](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/07-Leningrad/Arcade%20-%2007%20-%20Leningrad.ogg)|
+|![Leningrad](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/07-Leningrad/Leningrad.PNG)|
+|![Antartica](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/07-Leningrad/Antartica.PNG)|
+|Paris (lvls 8.22 to 8.24)|[08-Paris](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/08-Paris/Arcade%20-%2008%20-%20Paris.ogg)|
+|![Paris](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/08-Paris/Paris.PNG)|
+|London and Maya (lvls 9.25 to 9.27)|[09-London](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/09-London/Arcade%20-%2009%20-%20London.ogg)|
+|![London](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/09-London/London.PNG)|
+|![Maya](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/09-London/Maya.PNG)|
+|Barcelona and Easter Island (lvls 10.28 to 10.30 and 17.49 to 17.50)|[10-Barcelona](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/10-Barcelona/Arcade%20-%2010%20-%20Barcelona.ogg)|
+|![Barcelona](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/10-Barcelona/Barcelona.PNG)|
 ||
-|||
-||
-|||
-||
-|||
-||
-|||
-||
+|The End|[11-The End](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/11-The%20ENd/Arcade%20-%2011%20-%20The%20End.ogg)|
+|![The End](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/11-The%20ENd/The%20End.PNG)|
 |||
 ||
