@@ -30,7 +30,7 @@
 |![Maya](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/09-London/Maya.PNG)|
 |Barcelona and Easter Island (lvls 10.28 to 10.30 and 17.49 to 17.50)|[10-Barcelona](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/10-Barcelona/Arcade%20-%2010%20-%20Barcelona.ogg)|
 |![Barcelona](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/10-Barcelona/Barcelona.PNG)|
-||
+|![Easter Island](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/10-Barcelona/Easter%20island.PNG)|
 |The End|[11-The End](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/11-The%20ENd/Arcade%20-%2011%20-%20The%20End.ogg)|
 |![The End](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/11-The%20ENd/The%20End.PNG)|
 |||
