@@ -14,8 +14,9 @@
 |Ankor Watt and Athens (lvls 4.10 to 4.12 and 11.31 to 11.33)| [04-Ankor Watt](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/04-Angkor%20Wat/Arcade%20-%2004%20-%20Angkor%20Wat.ogg)|
 |![Ankor Watt](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/04-Angkor%20Wat/ankor%20watt.PNG)|
 |![Athens](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/04-Angkor%20Wat/Athens.PNG)|
-|||
-||
+|Australia and Kenya (lvls 5.13 to 5.15 and 13.37 to 13.39)|[05-Australia](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/05-Australia/Arcade%20-%2005%20-%20Australia.ogg)|
+|![Australia](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/05-Australia/Australia.PNG)|
+|![Kenya](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/05-Australia/Kenya.PNG)|
 |||
 ||
 |||
