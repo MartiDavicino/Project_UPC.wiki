@@ -1,5 +1,8 @@
 ### Audio
-## Edited by Aitor Álvarez
+# Edited by Aitor Álvarez
+
+The music in pang is divided between 17 levels, using some of them the same songs such as Emerald Temple and New York. Apart from the Main OST, the game includes music for different purposes like when the player is running out of time, or when the player completes a level. There are also the FX sounds like the firing sound or the poping from the bubbles. I will include here on this page a structured scheme to show where each sound takes place and why.
+
 # Music in levels:
 
 | Levels        | Song           | 
