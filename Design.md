@@ -55,6 +55,21 @@ Basically there are 3 types of blocks, the ones that when are hit they break up,
 
 # **Gameplay**
 
+The rules in this game are easy, the goal is to pop all the balloons to pass the level, and if a balloon touche the player, the player will lose a life. For destroy a balloon, the player may hit them with the hook, the biggest ballon will divide into 2 smaller balloons, and this one into 2 smaller and finally this on will divide into 2 more smaller that if they are hit they will disappear. Each player will start the game with 3 or 5 lives depending on the settings. But during the game, some extra lives are given so if the player loses a life they can retrieve it.                    
+Another goal to reach apart of finish all the levels is to get the biggest amount of points to be the best pang player. When the arcade machines were commons, at the end of the game or when the player runs out of lives, they could introduce their names to leave a mark of his achievement in the game. So the goal of the best players was to get the biggest amount of points. And there were different ways to get points:    
+
+   -The main provider of points is from balloons. To pop one of them gives a precise amount of point depending on its time:                      
+
+      The big balloons¡s give 50 points each, then split into 2 medium balls.
+      The medium balls give 10 points, splitting into 2 small balls each.
+      The small balloons give 200, splitting into 2 micro balloons each
+      The micro balls give 400 points each, then disappears as are the latest layer of balloons.
+
+   -The original game considers 3 ways of getting extra/bonus points at each level:       
+
+      There is a special reward for chained splits. After splitting a ball, each one of its same types split right after awards twice the normal amount of points, up to a maximum of 1600 points per micro ball.    
+      Breakable walls or floor objects award the extra amount of 500 points each when crashed
+      Time bonus: for every 1 second remaining when he level is completed awards an extra 1000 points.
 
 
 
