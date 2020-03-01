@@ -36,5 +36,9 @@ The music in pang is divided between 17 locations, using some of them the same s
 |![Easter Island](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/10-Barcelona/Easter%20island.PNG)|
 |The End|[11-The End](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/11-The%20ENd/Arcade%20-%2011%20-%20The%20End.ogg)|
 |![The End](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/11-The%20ENd/The%20End.PNG)|
+|Level Complete|[01d-Level Complete](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/01d-Level%20Complete/Arcade%20-%2001d%20-%20Level%20Complete.ogg)|
+|Getting Late (time < 50 seconds)|[01b-Getting Late](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/01b-Getting%20Late/Arcade%20-%2001b%20-%20Getting%20Late....ogg)|
+|Out of time!(time < 20 seconds)|[01c-Out of Time!](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/01c-Out%20of%20Time!/Arcade%20-%2001c%20-%20Out%20of%20Time!.ogg)|
+|Continue screen sound|[01e-continue](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/01e-Continue/Arcade%20-%2001e%20-%20Continue.ogg)|
+|High score Table (Name Entry)|[12-High Score Table](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20music/12-High%20Score%20Table/Arcade%20-%2012%20-%20High%20Score%20Table.ogg)|
 |||
-||
