@@ -32,7 +32,7 @@ This arcade machine uses Raster and its resolution: 384x224.
 
         
 
-##History of the game
+## History of the game
 
 Pang was developed by Mitchell Corporation developer located in Suginami, Tokyo, under several names (Pang, Buster Bros, and Pomping world). It was released the year 1989 and distributed by Capcom. Because of this new agreement between the two companies, Capcom developed a specific arcade machine with the so-called Capcom-Mitchell hardware, being this board a specific architecture only built for the deal. Mitchell corporation released 14 of these machines in the year 1989 and after its success, the company started to build more of them in the following years.
 
