@@ -55,7 +55,7 @@ The music in pang is divided between 17 locations, using some of them the same s
 
 ### Main FX Sounds
 
-##Shooting
+## Shooting
 
 | origin | Sound           | 
 | ------------- |:-------------:| 
@@ -84,5 +84,9 @@ The music in pang is divided between 17 locations, using some of them the same s
 |Animal hits a ballon||
 |Animal splits a ballon||
 |Animal makes a ballon bounce||
+
+## Unused
+
+There are a couple of sounds that are not used through the game, so I compiled them inside a single folder
 
 
