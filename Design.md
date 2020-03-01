@@ -10,12 +10,7 @@ The game is based on 17 locations or levels and in each one of them, there are 3
 
 Obviously the difficulty of the game increase as your progress in the game, and to augment the difficulty what they do is to incorporate new obstacles in the game such as more balloons, more structures, different enemies and more objects.
 
-Being a game where the scenario system is repeated a lot, there are no objects and enemies per level, but the same level randomly generates the possibility of an object or enemy summons.
-
-# **Gameplay**
-
-
-
+Being a game where the scenario system is repeated a lot, there are no objects and enemies per level, but the same level randomly generates the possibility of an object or enemy summons.        
 ### Balloons 
 The balloons are the main enemy in the game and except for the colour, that can switch between 3 colours, they will not change in the game, always when a ballon gets hit by the gun of the player will divide into 2 smaller balloons, this process for the biggest ballons will happen 4 times.
 
@@ -47,6 +42,11 @@ In this game, you will not only have to keep an eye on the balloons, as soon as 
 
 ### Room objects
 Basically there are 3 types of blocks, the ones that when are hit they break up, the ones that don't break up and others that are hidden and when the player hit them they give items. Also as a room object, exist stairs that are in some levels. 
+
+# **Gameplay**
+
+
+
 
 # **Controls**
 Pang is an arcade game so 
