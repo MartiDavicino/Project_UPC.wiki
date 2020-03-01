@@ -7,7 +7,7 @@
 
 [Design](https://github.com/MartiDavicino/Project_UPC/wiki/Design)
 
-[UI](https://github.com/MartiDavicino/Project_UPC/wiki/UI)
+[UI](https://github.com/MartiDavicino/Project_UPC/wiki/User-Interface)
 
 [Audio](https://github.com/MartiDavicino/Project_UPC/wiki/Audio)
 
