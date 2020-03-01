@@ -60,10 +60,9 @@ The music in pang is divided between 17 locations, using some of them the same s
 | origin | Sound           | 
 | ------------- |:-------------:| 
 |Firing sound||
-|wire hitting the cieling||
 |wire getting stucked||
-|rifle shot||
-|rifle Hitting the cieling||
+|Vulcan Missile shot||
+|Vulcan missile Hitting the cieling||
 
 ## Miscellaneous
 
@@ -74,8 +73,7 @@ The music in pang is divided between 17 locations, using some of them the same s
 |Object obtained||
 |Losing the shield||
 |Losing a life||
-|Extra life||
-|player Extended|[[FX] Player extended](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/%5BFX%5D-9%20Player%20Extended.wav)|
+|player Extended / extra life|[[FX] Player extended](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/%5BFX%5D-9%20Player%20Extended.wav)|
 
 ## Animals
 
