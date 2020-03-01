@@ -46,4 +46,6 @@ In this game, you will not only have to keep an eye on the balloons, as soon as 
 ### Room objects
 Basically there are 3 types of blocks, the ones that when are hit they break up, the ones that don't break up and others that are hidden and when the player hit them they give items. Also as a room object, exist stairs that are in some levels. 
 
+# **Controls**
+
 
