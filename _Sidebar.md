@@ -12,3 +12,5 @@
 [Audio](https://github.com/MartiDavicino/Project_UPC/wiki/Audio)
 
 [Art](https://github.com/MartiDavicino/Project_UPC/wiki/Art)
+
+[References](https://github.com/MartiDavicino/Project_UPC/wiki/References)
