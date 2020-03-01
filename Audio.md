@@ -46,6 +46,9 @@ The music in pang is divided between 17 locations, using some of them the same s
 ## FX Sounds
 
 ### Main Screen
+
+| origin | Sound           | 
+| ------------- |:-------------:| 
 |Insert Coin||
 |Clock||
 |plane flying||
@@ -53,6 +56,9 @@ The music in pang is divided between 17 locations, using some of them the same s
 ### Main FX Sounds
 
 ##Shooting
+
+| origin | Sound           | 
+| ------------- |:-------------:| 
 |Firing sound||
 |wire hitting the cieling||
 |wire getting stucked||
@@ -60,6 +66,9 @@ The music in pang is divided between 17 locations, using some of them the same s
 |rifle Hitting the cieling||
 
 ## Miscellaneous
+
+| origin | Sound           | 
+| ------------- |:-------------:| 
 |Exploding balloon||
 |Destroyed platform||
 |Object obtained||
@@ -68,6 +77,9 @@ The music in pang is divided between 17 locations, using some of them the same s
 |Extra life||
 
 ## Animals
+
+| origin | Sound           | 
+| ------------- |:-------------:| 
 |Animal dies||
 |Animal hits a ballon||
 |Animal splits a ballon||
