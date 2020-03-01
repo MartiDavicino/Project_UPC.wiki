@@ -18,7 +18,6 @@ During the levels, you can get different upgrades for your hook, but this gun wi
 -Vulcan Missile, allows to shoot at high speed and change the hook shot to high-calibre shots.
 
 ### Items
-
 Hitting balloons or destroying structures will benefit you by dropping some items that will help you to overcome the level. The articles will be the following:                         
 -A clock that will stop time for a short period of time.                      
 -A force field that will prevent you from losing a life if you are hit by an enemy.              
