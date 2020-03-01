@@ -52,4 +52,5 @@ Basically there are 3 types of blocks, the ones that when are hit they break up,
 Pang is an arcade game so its controls will be related to arcade machines, where each player will have a joystick and 2 buttons.               
 One button will use it to select the game modes and be able to control the game menu and the other will use it inside the game to shoot the hook. The joystick will use it to move the character across the map.
 
+![](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Design%20pang/146e81ef-6ce5-4b94-9353-81d29dbc29b1.png)
 
