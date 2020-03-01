@@ -14,7 +14,7 @@ Being a game where the scenario system is repeated a lot, there are no objects a
 
 
 
-### Ballons 
+### Balloons 
 The balloons are the main enemy in the game and except for the colour, that can switch between 3 colours, they will not change in the game, always when a ballon gets hit by the gun of the player will divide into 2 smaller balloons, this process for the biggest ballons will happen 4 times.
 
 ### Power-ups
