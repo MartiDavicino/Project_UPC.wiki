@@ -35,11 +35,15 @@ Hitting ballons or destroying structures will benefit you by dropping some items
 
 ### Animals
 In this game, you will not only have to keep an eye on the balloons, as soon as you progress you will encounter enemies that will make the levels more difficult. Their main goal is to annoy the player making that if they hit the player, the player will not be able to shoot for 4 seconds. There are different types of enemies:  
-   -The Crab can't hit the player but they will hit the balloons. Every time they hit something they lose 1 life and they have 2.
-   -The Humming-bird can't hit the player they just hit the balloons. Every time they hit something they lose 1 life and they have 2.
-   -The Owl can hit the player and if this happen the player will lose a life. His movement is a horizontal straight line and they have two lives that will lose if the player hit them with the hook.
-   -The Hermit crab can hit the player causing him to lose a life. When they respawn they will scale the side of the screen to reach the ceiling or any structure that is on top of the player, then they will fall. They just have 1 live. 
-   -The Bird move in circles and if they hit the player will make him lose a life. They have 2 lives.
+   -The Crab can't hit the player but they will hit the balloons. Every time they hit something they lose 1 life and they have 2.                    
+   -The Humming-bird can't hit the player they just hit the balloons. Every time they hit something they lose 1 life and they have 2.                          
+   -The Owl can hit the player and if this happens the player will lose a life. His movement is a horizontal straight line and they have two lives that will lose if the player hit them with the hook.                      
+   -The Hermit crab can hit the player causing him to lose a life. When they respawn they will scale the side of the screen to reach the ceiling or any structure that is on top of the player, then they will fall. They just have 1 live.                        
+   -The Bird move in circles and if they hit the player will make him lose a life. They have 2 lives.            
 
+![](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Design%20pang/109423.png)
+
+### Room objects
+Basically there are 3 types of blocks, the ones that when are hit they break up, the ones that don't break up and others that are hidden and when the player hit them they give items. Also as a room object, exist stairs that are in some levels. 
 
 
