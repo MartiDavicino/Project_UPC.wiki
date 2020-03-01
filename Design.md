@@ -28,7 +28,8 @@ Hitting ballons or destroying structures will benefit you by dropping some items
    -Dynamite that pops all of the balloons down to their smallest size simultaneously.                    
    -Lifes, that will add extra life.                      
    -Fruits will provide extra points for the player. If the fruit reaches the ground it will give more points.       
-   -Star is the rarest item and if the player catches it all the balloons will disappear completing the level and will receive 100,00 extra point.         
+   -Star is the rarest item and if the player catches it all the balloons will disappear completing the level and will receive 100,00 extra point.   
+![](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Design%20pang/109438234.png)    
 
 ### Animals
 In this game, you will not only have to keep an eye on the balloons, as soon as you progress you will encounter enemies that will make the levels more difficult. Their main goal is to annoy the player making that if they hit the player, the player will not be able to shoot for 4 seconds. There are different types of enemies:  
