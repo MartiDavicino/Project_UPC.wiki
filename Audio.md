@@ -86,6 +86,6 @@ The music in pang is divided between 17 locations, using some of them the same s
 
 ## Unused
 
-There are a couple of sounds that are not used through the game, so I compiled them inside a single folder
+There are a couple of sounds that are not used through the game, so I compiled them inside a single folder: [Not used](https://github.com/MartiDavicino/Project_UPC/tree/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/Not%20used)
 
 
