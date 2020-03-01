@@ -1,8 +1,8 @@
-# _**Narrative Structure:**_
+# **Narrative Structure:**
 
 Pang is not a game known for its background storyline, it is based on the story of 2 brothers travelling around the world fighting against bubbles that fall from the sky and when they are hit by the character's weapon (a hook) divide until they disappear. As you can see, the forte of this game is not the background storyline but being a game released in 1989 and mainly arcade, like most arcade games, they are characterized by their lack of lore. This game got fame for the simplicity of playing it and how addictive it was.
 
-# _**Analysis of each level**_
+# **Analysis of each level**
 
 The game is based on 17 locations or levels and in each one of them, there are 3 stages, morning, afternoon and night, except for the last level that only has 2. How the history of the game is two brothers travelling around the world, each level is a different site and the animation between each level is a plane flying between locations.
 
@@ -10,7 +10,7 @@ Obviously the difficulty of the game increase as your progress in the game, and 
 
 Being a game where the scenario system is repeated a lot, there are no objects and enemies per level, but the same level randomly generates the possibility of an object or enemy summons.
 
-# _**Gameplay**_
+# **Gameplay**
 
 
 
