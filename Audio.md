@@ -49,7 +49,7 @@ The music in pang is divided between 17 locations, using some of them the same s
 
 | origin | Sound           | 
 | ------------- |:-------------:| 
-|Insert Coin||
+|Insert Coin|[Credit](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Credit.wav)|
 |Clock||
 |plane flying||
 
@@ -75,6 +75,7 @@ The music in pang is divided between 17 locations, using some of them the same s
 |Losing the shield||
 |Losing a life||
 |Extra life||
+|player Extended|[[FX] Player extended](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/%5BFX%5D-9%20Player%20Extended.wav)|
 
 ## Animals
 
