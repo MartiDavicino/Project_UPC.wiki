@@ -1,3 +1,5 @@
+Edited by Adrià Castelló
+
 # **Narrative Structure:**
 
 Pang is not a game known for its background storyline, it is based on the story of 2 brothers travelling around the world fighting against bubbles that fall from the sky and when they are hit by the character's weapon (a hook) divide until they disappear. As you can see, the forte of this game is not the background storyline but being a game released in 1989 and mainly arcade, like most arcade games, they are characterized by their lack of lore. This game got fame for the simplicity of playing it and how addictive it was.
