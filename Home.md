@@ -1,4 +1,2 @@
 
 
-Aitor eres un mononucleico
-
