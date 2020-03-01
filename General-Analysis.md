@@ -23,6 +23,7 @@ Pang was released like any other Arcade game from that time. The marketing metho
 CPU : Z80 (Encrypted Kabuki Model) @ 8 MHz
 
 Pang was distributed by Capcom, so Michael and Capcom  created the Capcom Michael Board for their specific games.
+It can be checked [Here](http://www.system16.com/hardware.php?id=792) .
 
 Sound Chips : MSM6295 @ 8 kHz, YM2413 @ 3.579545 MHz, 
 
