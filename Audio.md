@@ -50,8 +50,8 @@ The music in pang is divided between 17 locations, using some of them the same s
 | origin | Sound           | 
 | ------------- |:-------------:| 
 |Insert Coin|[Credit](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Credit.wav)|
-|Clock||
-|plane flying||
+|Clock|[Clock](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/%5BFX%5D-Clock.wav)|
+|plane flying|[Plane Movement](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/%5BFX%5D-Plane%20movement.wav)|
 
 ### Main FX Sounds
 
@@ -59,28 +59,28 @@ The music in pang is divided between 17 locations, using some of them the same s
 
 | origin | Sound           | 
 | ------------- |:-------------:| 
-|Firing sound||
-|wire getting stucked||
-|Vulcan Missile shot||
-|Vulcan missile Hitting the cieling||
+|Firing sound|[[FX] Firing](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/%5BFX%5D-%20firing%20sound.wav)|
+|wire getting stucked|[[FX] wire stuck on ceiling (needs check)](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/13%20%5BFX%5D-0d%20wire%20stiking%20ceiling.wav)|
+|Vulcan Missile shot|[[FX] vulcan missile shot ](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/10%20%5BFX%5D-0a%20Vulcan%20missile%20shot.wav)|
+|Vulcan missile Hitting the cieling|[[FX] Vulcan hitting ceiling](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/12%20%5BFX%5D-0c%20vulcan%20missile%20ceiling.wav)|
 
 ## Miscellaneous
 
 | origin | Sound           | 
 | ------------- |:-------------:| 
-|Exploding balloon||
-|Destroyed platform||
-|Object obtained||
-|Losing the shield||
-|Losing a life||
+|Exploding balloon|[[FX] Exploding ballon](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/%5BFX%5D-Ballon%20pop.wav)|
+|Destroyed platform|[Platform breaking](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/%5BFX%5D-platform%20breaking.wav)|
+|Object obtained|[Object](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/%5BFX%5D-Object.wav)|
+|Losing the shield|[Getting hit](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/11%20%5BFX%5D-0b%20getting%20hit.wav)|
+|Losing a life|[Player dies](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/14%20%5BFX%5D-0e%20Missed.wav)|
 |player Extended / extra life|[[FX] Player extended](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/%5BFX%5D-9%20Player%20Extended.wav)|
 
 ## Animals
 
 | origin | Sound           | 
 | ------------- |:-------------:| 
-|Animal dies||
-|Animal hits a ballon||
+|Animal dies|[Animal Dies](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/%5BFX%5D-Enemy%20Dies.wav)|
+|Animal hits a ballon|[Animal Hits ballon](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/Music%20and%20FX/Pang%20FX/Pang%20FX%20-%20Fixed/15%20%5BFX%5D-0f%20Animal%20bounces%20bubble.wav)|
 |Animal splits a ballon||
 |Animal makes a ballon bounce||
 
