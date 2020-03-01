@@ -8,8 +8,14 @@ The game is based on 17 locations or levels and in each one of them, there are 3
 
 Obviously the difficulty of the game increase as your progress in the game, and to augment the difficulty what they do is to incorporate new obstacles in the game such as more balloons, more structures, different enemies and more objects.
 
+Being a game where the scenario system is repeated a lot, there are no objects and enemies per level, but the same level randomly generates the possibility of an object or enemy summons.
+
+# _**Gameplay**_
+
+
+
 ### Ballons 
-The balloons are the main enemy in the game and except for the colour they will not change in the game, always when a ballon gets hit by the gun of the player will divide into 2 smaller balloons, this process for the biggest ballons will happen 4 times.
+The balloons are the main enemy in the game and except for the colour, that can switch between 3 colours, they will not change in the game, always when a ballon gets hit by the gun of the player will divide into 2 smaller balloons, this process for the biggest ballons will happen 4 times.
 
 ### Power-ups
 During the levels, you can get different upgrades for your hook, but this gun will never change. There are 3 power-ups:                                                   
