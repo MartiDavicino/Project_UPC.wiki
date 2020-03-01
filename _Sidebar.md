@@ -1,13 +1,13 @@
-|Page|Nº|
 
-|Welcome Page||
 
-|General Analisis||
+[Welcome page](https://github.com/MartiDavicino/Project_UPC/wiki/Welcome-Page)
 
-|Design||
+[General Analisis](https://github.com/MartiDavicino/Project_UPC/wiki/General-Analysis)
 
-|UI||
+[Design](https://github.com/MartiDavicino/Project_UPC/wiki/Design)
 
-|Audio||
+[UI](https://github.com/MartiDavicino/Project_UPC/wiki/UI)
 
-|Art||
+[Audio](https://github.com/MartiDavicino/Project_UPC/wiki/Audio)
+
+[Art](https://github.com/MartiDavicino/Project_UPC/wiki/Art)
