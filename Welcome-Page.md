@@ -14,5 +14,10 @@ Starting on the left we have Aitor Álvarez, followed by Adrià Castelló, Mart�
 ![Grupo ''Los Merlaos''](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/WhatsApp%20Image%202020-03-01%20at%2017.33.41.jpeg)
 
 # Index
-1 - Welcome page
-2 - 
+1 - Welcome page\n
+2 - General Analisis\n
+3 - Design\n
+4 - User Interface\n
+5 - Audio\n
+6 - Art\n
+7 - References\n
