@@ -17,17 +17,19 @@ Starting on the left we have Aitor Álvarez, followed by Adrià Castelló, Mart�
 
 # Index
 
-1 - [General Analysis](https://github.com/MartiDavicino/Project_UPC/wiki/General-Analysis)
+1 - [Welcome Page](https://github.com/MartiDavicino/Project_UPC/wiki)
 
-2 - [Design](https://github.com/MartiDavicino/Project_UPC/wiki/Design)
+2 - [General Analysis](https://github.com/MartiDavicino/Project_UPC/wiki/General-Analysis)
 
-3 - [User Interface](https://github.com/MartiDavicino/Project_UPC/wiki/User-Interface) 
+3 - [Design](https://github.com/MartiDavicino/Project_UPC/wiki/Design)
 
-4 - [Audio](https://github.com/MartiDavicino/Project_UPC/wiki/Audio) 
+4 - [User Interface](https://github.com/MartiDavicino/Project_UPC/wiki/User-Interface) 
 
-5 - [Art](https://github.com/MartiDavicino/Project_UPC/wiki/Art) 
+5 - [Audio](https://github.com/MartiDavicino/Project_UPC/wiki/Audio) 
 
-6 - [References](https://github.com/MartiDavicino/Project_UPC/wiki/References) 
+6 - [Art](https://github.com/MartiDavicino/Project_UPC/wiki/Art) 
+
+7 - [References](https://github.com/MartiDavicino/Project_UPC/wiki/References) 
 
  [Welcome Page](https://github.com/MartiDavicino/Project_UPC/wiki)
 
