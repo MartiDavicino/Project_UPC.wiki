@@ -31,7 +31,6 @@ Starting on the left we have Aitor Álvarez, followed by Adrià Castelló, Mart�
 
 7 - [References](https://github.com/MartiDavicino/Project_UPC/wiki/References) 
 
- [Welcome Page](https://github.com/MartiDavicino/Project_UPC/wiki)
 
 
 ### Group photo
