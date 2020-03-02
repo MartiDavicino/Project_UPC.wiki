@@ -16,7 +16,7 @@ Starting on the left we have Aitor Álvarez, followed by Adrià Castelló, Mart�
 
 
 # Index
-1 - [Welcome Page](https://github.com/MartiDavicino/Project_UPC/wiki/Welcome-page)
+1 - [Welcome Page](https://github.com/MartiDavicino/Project_UPC/wiki)
 
 2 - [General Analysis](https://github.com/MartiDavicino/Project_UPC/wiki/General-Analysis)
 
