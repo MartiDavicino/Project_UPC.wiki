@@ -1,7 +1,7 @@
 
 # Index
 
-[Welcome page](https://github.com/MartiDavicino/Project_UPC/wiki/Welcome-Page)
+[Welcome page](https://github.com/MartiDavicino/Project_UPC/wiki)
 
 [General Analisis](https://github.com/MartiDavicino/Project_UPC/wiki/General-Analysis)
 
