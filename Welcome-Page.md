@@ -12,13 +12,20 @@ Starting on the left we have Aitor Álvarez, followed by Adrià Castelló, Mart�
 
 
 # Index
-1. Welcome page
-2. General Analisis
-3. Design
-4. User Interface
-5. Audio
-6. Art
-7. References
+1 - [Welcome Page](https://github.com/MartiDavicino/Project_UPC/wiki/Welcome-Page)
+
+2 - [General Analysis](https://github.com/MartiDavicino/Project_UPC/wiki/General-Analysis)
+
+3 - [Design](https://github.com/MartiDavicino/Project_UPC/wiki/Design)
+
+4 - [User Interface](https://github.com/MartiDavicino/Project_UPC/wiki/User-Interface) 
+
+5 - [Audio](https://github.com/MartiDavicino/Project_UPC/wiki/Audio) 
+
+6 - [Art](https://github.com/MartiDavicino/Project_UPC/wiki/Art) 
+
+7 - [References](https://github.com/MartiDavicino/Project_UPC/wiki/References) 
+
 
 ### Group photo
 ![Grupo ''Los Merlaos''](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/WhatsApp%20Image%202020-03-01%20at%2017.33.41.jpeg)
