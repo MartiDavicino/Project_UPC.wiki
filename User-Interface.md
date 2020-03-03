@@ -9,7 +9,7 @@ After we pass the title screen we encounter the first interactuable menu where w
 
 ![pressStart](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/UI/Captura1.PNG)
 
-When we press start the map selection menu opens, where we can move through the different unlocked citys in order to select them and play the level. This menu will open everytime we finish a level so we can decide which one we want to play next.
+When we press start, the map selection menu opens, where we can move through the different unlocked citys in order to select them and play the level. This menu will open everytime we finish a level so we can decide which one we want to play next.
 
 ![map_menu](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/UI/captura2.PNG)
 
