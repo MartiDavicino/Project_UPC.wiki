@@ -15,6 +15,8 @@ When we press start, the map selection menu opens, where we can move through the
 
 ![map_menu](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/UI/captura2.PNG)
 
+![map_menu_sprites](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/UI/Captura8.PNG)
+
 
 
 
