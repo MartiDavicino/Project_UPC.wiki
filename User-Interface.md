@@ -1,4 +1,4 @@
-## Interface Worklfow
+# Interface Worklfow
 To analyze the workflow of the game's user interface I will go through each interactuable menu that allows us to take different decisions within the game.
 
 When we first run the game as it is an 80s arcade videogame it Will ask the user to insert a coin in the machine. Since we will be playing from a computer this demand can be easly skipped and substituted by a opening title game intro.
@@ -9,7 +9,7 @@ After we pass the title screen we encounter the first interactuable menu where w
 
 ![pressStart](https://github.com/MartiDavicino/Project_UPC/blob/master/Wiki/UI/Captura1.PNG)
 
-# Map menu
+## Map menu
 
 When we press start, the map selection menu opens, where we can move through the different unlocked citys in order to select them and play the level. This menu will open everytime we finish a level so we can decide which one we want to play next.
 
