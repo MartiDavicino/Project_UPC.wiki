@@ -19,7 +19,7 @@ When we press start, the map selection menu opens, where we can move through the
 
 ## Level Hud
 
-After we select the level and we get ingame we 
+After we select the level and we get ingame we can quickly identify the environment where the gameplay occurs. In this screen we have multiple hud elements giving us information about what's happening.
 
 
 
