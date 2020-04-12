@@ -1,2 +1,2 @@
-$git hub -l
+$ git hub -l "lalsl"
 v0.05
